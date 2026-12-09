@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/demodata.ts","./src/main.tsx","./src/scanner.ts","./src/store.tsx","./src/types.ts","./src/utils.ts","./src/components/creativethumbnail.tsx","./src/screens/approvalscreen.tsx","./src/screens/intelligencescreen.tsx","./src/screens/monitoringscreen.tsx","./src/screens/overviewscreen.tsx","./src/screens/scannerscreen.tsx"],"version":"5.9.3"}
